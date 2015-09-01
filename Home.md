@@ -15,7 +15,7 @@
 #### 강의 노트 
 
 [강의 1 - 강의 소개]
-(https://github.com/dknife/201501LEC_OOP_JAVA/raw/master/LectureNotes/01_JavaIntro.pdf)
+(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
 
 
 ------------------

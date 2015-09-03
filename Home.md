@@ -17,5 +17,7 @@
 [강의 1 - 강의 소개]
 (https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec1_Intro.pdf)
 
+(https://github.com/dknife/201502_GameMath/blob/master/LectureNotes/Lec2_vector.pdf)
+
 
 ------------------

@@ -30,4 +30,4 @@
 ------------------
 
 [실습 1 - 벡터의 크기와 방향]
-()
+(https://github.com/dknife/201502_GameMath/blob/master/TheFirstVector/TheFirstVector/main.cpp)

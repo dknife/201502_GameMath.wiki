@@ -23,4 +23,6 @@
 [강의 3 - 벡터 연산]
 (https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec3_vectorOperations.pdf)
 
+[강의 4 - 행렬]
+(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec4_matrix.pdf)
 ------------------

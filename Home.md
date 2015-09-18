@@ -33,7 +33,7 @@
 ------------------
 
 [실습 1 - 벡터의 크기와 방향]
-(https://github.com/dknife/201502_GameMath/blob/master/TheFirstVector/TheFirstVector/main.cpp)
+(https://github.com/dknife/201502_GameMath/blob/master/Examples/00_TheFirstVector/TheFirstVector/main.cpp)
 
 [실습 2 - 벡터 내적의 응용]
-(https://github.com/dknife/201502_GameMath/blob/master/dotProduct/dotProduct/main.cpp)
+(https://github.com/dknife/201502_GameMath/blob/master/Examples/01_dotProduct/dotProduct/main.cpp)

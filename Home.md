@@ -27,7 +27,7 @@
 (https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec4_Matrix.pdf)
 
 [강의 5 - 변환]
-(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec4_Transform.pdf)
+(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec5_Transform.pdf)
 
 
 ------------------

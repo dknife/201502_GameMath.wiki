@@ -24,7 +24,7 @@
 (https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec3_VectorOperations.pdf)
 
 [강의 4 - 행렬]
-(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec4_Matrix.pdf)
+(https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec4_matrix.pdf)
 
 [강의 5 - 변환]
 (https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec5_Transform.pdf)

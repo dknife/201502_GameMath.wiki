@@ -14,6 +14,9 @@
 
 게임프로그래머를 위한 수학과 OpenGL 프로그래밍 - 강영민 - GS인터비전
 
+#### 과제 1
+실습 3의 내용을 수정하여 입력된 세 점이 이루는 평면의 법선 벡터를 구하라.
+
 #### 강의 노트 
 
 [강의 1 - 강의 소개]
@@ -39,3 +42,6 @@
 
 [실습 2 - 벡터 내적의 응용]
 (https://github.com/dknife/201502_GameMath/blob/master/Examples/01_dotProduct/dotProduct/main.cpp)
+
+[실습 3 - 벡터 외적의 응용]
+()

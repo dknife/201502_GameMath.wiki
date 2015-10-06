@@ -56,4 +56,4 @@
 (https://github.com/dknife/201502_GameMath/blob/master/Examples/crossProduct/crossProduct/main.cpp)
 
 [실습 4 - 행렬 구현]
-(https://github.com/dknife/201502_GameMath/tree/master/Examples/Matrix/Matrix)
+(https://github.com/dknife/201502_GameMath/blob/master/Examples/Matrix/Matrix/main.cpp)

@@ -68,3 +68,6 @@
 
 [실습 5 - 행렬과 행렬 곱하기]
 (https://github.com/dknife/201502_GameMath/tree/master/Examples/Matrix2/Matrix2)
+
+[실습 6 - 회전행렬 구하기]
+(https://github.com/dknife/201502_GameMath/tree/master/Examples/Matrix2/Matrix2)

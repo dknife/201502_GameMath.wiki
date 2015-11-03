@@ -49,6 +49,7 @@
 
 [강의 6 - 사원수(quaternions)]
 (https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec6_Quaternion.pdf)
+
 ------------------
 
 [실습 1 - 벡터의 크기와 방향]

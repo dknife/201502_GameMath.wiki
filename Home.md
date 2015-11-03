@@ -62,5 +62,5 @@
 [실습 4 - 행렬 구현]
 (https://github.com/dknife/201502_GameMath/blob/master/Examples/Matrix/Matrix/main.cpp)
 
-[실습 5 - 행렬 구현 2: 행렬-행렬 곱하기]
-(https://github.com/dknife/201502_GameMath/blob/master/Examples/Matrix/Matrix/main.cpp)
+[실습 5 - 행렬과 행렬 곱하기]
+(https://github.com/dknife/201502_GameMath/tree/master/Examples/Matrix2/Matrix2)

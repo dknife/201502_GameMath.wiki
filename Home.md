@@ -73,3 +73,6 @@
 
 [실습 6 - 회전행렬 구하기]
 (https://github.com/dknife/201502_GameMath/tree/master/Examples/Rotate/Rotate)
+
+[실습 7 - 변환 다루기]
+(https://github.com/dknife/201502_GameMath/tree/master/Examples/Transform/Transform)

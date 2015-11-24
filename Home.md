@@ -78,3 +78,6 @@
 
 [실습 7 - 변환 다루기]
 (https://github.com/dknife/201502_GameMath/tree/master/Examples/Transform/Transform)
+
+[실습 8 - 변환에 회전 적용하기]
+(https://github.com/dknife/201502_GameMath/tree/master/Examples/TransformRT/TransformRT)

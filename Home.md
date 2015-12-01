@@ -61,6 +61,9 @@
 [강의 7 - 조명]
 (https://github.com/dknife/201502_GameMath/raw/master/LectureNotes/Lec7_Lighting.pdf)
 
+[강의 8 - 충돌의 감지]
+
+
 ------------------
 
 [실습 1 - 벡터의 크기와 방향]
